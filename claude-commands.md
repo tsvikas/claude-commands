@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.326 (2026-11-16) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.327 (2026-11-17) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -248,7 +248,7 @@ Claude loads these on its own when a task calls for them; type one to load it up
 ## Inspect & diagnose
 
 - `/usage` · `/cost` · `/stats`: session cost and plan limits; also breakdowns per skill, agent and `/loop`, plus prompt-cache hit ratio. `f` applies the fixes its warnings name
-- `/status`: version, model, account, connectivity; also session kind and whether GitHub is connected for cloud sessions
+- `/status`: version, model, account, connectivity; also session kind and whether GitHub is connected for cloud sessions, and setup problems: broken agent, skill and command files, keybinding errors, hook matchers that never match
 - `/doctor` · `/checkup` ⚡: setup checkup that diagnoses issues and can fix them; they include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
 - `/doctor prompt-audit [path]` ⚡: audit CLAUDE.md files, skills, agents and commands for prompting written for older models
 - `/skill-doctor`: which of your loaded skills go unused and what each costs in context, so you can prune them (needs feature-flag fetching)
@@ -287,7 +287,7 @@ Skills and plugins you enable on claude.ai also load in your terminal sessions.
 
 - `/statusline` ⚡: configure the status line (describe it, or auto-configure from your shell prompt)
 - `/theme`: color theme
-- `/tui [default|fullscreen]`: renderer; relaunches with the conversation intact. With no argument, prints the active one
+- `/tui [classic|fullscreen]`: switch renderer; relaunches with the conversation intact. With no argument, prints the active one
 - `/scroll-speed`: mouse wheel speed (fullscreen mode)
 - `/keybindings`: open keyboard shortcuts file
 - `/voice [hold|tap|off]`: voice dictation mode; once on, use `Space` to dictate. With no argument, toggles it
