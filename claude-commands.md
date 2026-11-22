@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.329 (2026-11-19) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.330 (2026-11-20) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -95,7 +95,7 @@ The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl
 
 ### See what it is doing
 
-Mods draw in a band above the prompt and in panes; a built-in mod draws the diff panel.
+Mods draw in a band above the prompt and in panes; a built-in mod draws the diff panel, and another, easel, draws a chart when you ask for one (Pro, Max, Team or Enterprise; macOS and Linux).
 
 - `/diff`: interactive diff viewer for uncommitted changes; in fullscreen, a live panel beside the conversation
 - `Ctrl+X B` (in the diff panel): cycle what it compares against: session, uncommitted, branch
