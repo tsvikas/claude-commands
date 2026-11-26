@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.331 (2026-11-23) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.332 (2026-11-25) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -192,7 +192,7 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 
 - `/goal [condition|clear]` ⚡: keep working until a condition is met. With no argument, shows the current goal
 - `/loop [interval] [prompt]` · `/proactive` ⚡: run a prompt on an interval (or self-paced); with no prompt it runs an autonomous check, or `.claude/loop.md`
-- `/schedule [description]` · `/routines` ⚡ ☁️: cron-scheduled cloud agents
+- `/schedule [description]` · `/routines` ⚡ ☁️: cloud scheduled tasks: a cloud agent that starts on a cron schedule or once at a set time
 
 ### See what is running, and control it
 
@@ -279,6 +279,7 @@ What you set here is persistent between sessions.
 ### Extensions
 
 Skills and plugins you enable on claude.ai also load in your terminal sessions.
+MCP servers can provide skills too, listed in the `/` menu as `server:skill` (beta).
 
 - `/plugin [subcommand]`: manage plugins (list, install, enable, disable)
 - `/reload-plugins [--force]`: reload active plugins, when a change didn't take effect on its own
