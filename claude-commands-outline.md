@@ -52,7 +52,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 - **Reference:** `/dataviz`, `/workflow-authoring`, `/plugin-authoring`, `/artifact-diagramming`, `/artifact-capabilities`
 - **Claude API projects:** `/claude-api`, `/claude-api migrate`, `/claude-api upgrade`, `/claude-api api-version`, `/claude-api managed-agents-onboard`, `/claude-api managed-agents-onboard <url>`, `/claude-api managed-agents-onboard <quickstart-name>`, `/claude-api managed-agents-secure`, `/claude-api prompt-audit`, `/claude-api cost-optimize`, `/claude-api latency-optimize`, `/claude-api build-eval`, `/claude-api hillclimb`, `/claude-api preserved-thinking-migration`
 
-## [Project knowledge](claude-commands.md#project-knowledge)
+## [Project setup](claude-commands.md#project-setup)
 
 - `/init`, `/memory`, `/run-skill-generator`, `/team-onboarding`, `/design-sync`
 

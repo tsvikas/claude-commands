@@ -20,7 +20,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Delegate & automate](#delegate--automate) — subagents, forks, workflows, goals, loops, scheduled runs
 - [Artifacts](#artifacts) — artifacts, design, slides
 - [Specialist skills](#specialist-skills) — reference docs, Claude API
-- [Project knowledge](#project-knowledge) — CLAUDE.md, init, memory, design sync
+- [Project setup](#project-setup) — CLAUDE.md, init, memory, design sync
 - [Inspect & diagnose](#inspect--diagnose) — cost, status, doctor, feedback
 - [Configure](#configure) — settings, permissions, sandbox, MCP, plugins, skills, look & feel, account, integrations
 - [Updates](#updates) — release notes, restart to apply an update
@@ -237,7 +237,7 @@ Claude loads these on its own when a task calls for them; type one to load it up
 - `/claude-api hillclimb` ⚡: improve the app step by step against an existing eval
 - `/claude-api preserved-thinking-migration` ⚡: find edits that drop preserved thinking, and fix them one at a time; covers edits to earlier turns, system prompt or tools
 
-## Project knowledge
+## Project setup
 
 `CLAUDE.md` is read at launch from the working directory and every directory above it, plus `~/.claude/CLAUDE.md`; a subdirectory's loads when Claude reads a file there.
 `AGENTS.md` is read the same way, but only when no `CLAUDE.md` exists in the working directory or above; Project instructions in `/config` can make Claude read both.
