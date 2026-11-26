@@ -14,7 +14,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Set how Claude runs](#set-how-claude-runs) — model, fast mode, thinking, effort, output style, permission mode, plan mode, working directory
 - [Write the prompt](#write-the-prompt) — `@file`, `!cmd`, `ultrathink`, newline, history, paste, voice
 - [While Claude works](#while-claude-works) — stop, background, send now, side question, transcript, diff, focus view
-- [Check the work](#check-the-work) — reviews, simplify, run, verify, browser tasks
+- [Check the work](#check-the-work) — reviews, simplify, run, verify, browser tasks, PRs
 - [Manage the conversation](#manage-the-conversation) — context, compact, clear, branch, rewind, copy, export
 - [Manage sessions](#manage-sessions) — recap, rename, resume, teleport, background, desktop, Remote Control, exit
 - [Delegate & automate](#delegate--automate) — subagents, forks, workflows, goals, loops, scheduled runs
@@ -130,6 +130,10 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `/verify` (with a project `verify` skill) ⚡: verify by following the saved recipe. Claude also runs it before committing code changes
 - `/claude-in-chrome [task]` ⚡: have Claude carry out a task in your browser — test a web app, read console logs, fill forms, extract data from pages
 
+### Ship it
+
+- `/autofix-pr [prompt]` ⚡ ☁️: watch a PR, push fixes when CI fails
+
 ## Manage the conversation
 
 - `/context [all]`: visualize context usage
@@ -189,7 +193,6 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 - `/goal [condition|clear]` ⚡: keep working until a condition is met. With no argument, shows the current goal
 - `/loop [interval] [prompt]` · `/proactive` ⚡: run a prompt on an interval (or self-paced); with no prompt it runs an autonomous check, or `.claude/loop.md`
 - `/schedule [description]` · `/routines` ⚡ ☁️: cron-scheduled cloud agents
-- `/autofix-pr [prompt]` ⚡ ☁️: watch a PR, push fixes when CI fails
 
 ### See what is running, and control it
 

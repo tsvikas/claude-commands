@@ -23,6 +23,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 - **Review the change:** `/code-review`, `/code-review ultra`, `/simplify`, `/security-review`
 - **Run it:** `/run`, `/verify` (no project `verify` skill), `/verify` (with a project `verify` skill), `/claude-in-chrome`
+- **Ship it:** `/autofix-pr`
 
 ## [Manage the conversation](claude-commands.md#manage-the-conversation)
 
@@ -39,7 +40,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 - **Hand a task to a copy of this conversation:** `/subtask`, `/fork`
 - **Run agents in parallel:** `ultracode`, `/batch`, `/deep-research`
-- **Keep Claude working unattended:** `/goal`, `/loop`, `/schedule`, `/autofix-pr`
+- **Keep Claude working unattended:** `/goal`, `/loop`, `/schedule`
 - **See what is running, and control it:** `/tasks`, `Ctrl+X Ctrl+K`, `/workflows`, `/list-agents`
 
 ## [Artifacts](claude-commands.md#artifacts)
