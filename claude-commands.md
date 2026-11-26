@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.330 (2026-11-20) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.331 (2026-11-23) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -20,7 +20,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Delegate & automate](#delegate--automate) — subagents, forks, workflows, goals, loops, scheduled runs
 - [Artifacts](#artifacts) — artifacts, design, slides
 - [Specialist skills](#specialist-skills) — reference docs, Claude API
-- [Project setup](#project-setup) — CLAUDE.md, init, memory, design sync
+- [Project setup](#project-setup) — CLAUDE.md, init, memory, approvals, design sync
 - [Inspect & diagnose](#inspect--diagnose) — cost, status, doctor, feedback
 - [Configure](#configure) — settings, permissions, sandbox, MCP, plugins, skills, look & feel, account, integrations
 - [Updates](#updates) — release notes, restart to apply an update
@@ -245,6 +245,7 @@ Claude loads these on its own when a task calls for them; type one to load it up
 - `/init` ⚡: generate CLAUDE.md for a project
 - `/memory`: edit CLAUDE.md / rules files, toggle auto-memory (project-scoped)
 - `/run-skill-generator` ⚡: teach `/run` and `/verify` how to build, launch and drive this project
+- `/claude-approvals [request]` ⚡: edit, explain or tune your Claude Approvals policy file or classifier; the policy sets who must approve each path of a GitHub PR (needs feature-flag fetching)
 - `/design-sync [hint]` ⚡: sync a React design system to Claude Design
 - `/team-onboarding` ⚡: onboarding guide for teammates
 
