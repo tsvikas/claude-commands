@@ -23,7 +23,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 - **Review the change:** `/code-review`, `/code-review ultra`, `/simplify`, `/security-review`
 - **Run it:** `/run`, `/verify` (no project `verify` skill), `/verify` (with a project `verify` skill), `/claude-in-chrome`
-- **Ship it:** `/autofix-pr`
+- **Ship it:** `/ship`, `/steward`, `/autofix-pr`
 
 ## [Manage the conversation](claude-commands.md#manage-the-conversation)
 

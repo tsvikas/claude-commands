@@ -118,7 +118,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 ### Review the change
 
-- `/code-review [effort-level] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path]` · `/review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`
+- `/code-review [effort-level] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path]` · `/review` · `/ship:review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`
 - `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). On a github.com PR target, `--post` preselects posting the findings to the PR
 - `/simplify [target]` ⚡: simplify the code (runs 4 parallel agents: reuse, simplify, efficiency, abstraction level)
 - `/security-review` ⚡: review the local changes for injection / auth / data-exposure risks
@@ -132,6 +132,8 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 ### Ship it
 
+- `/ship [effort-level] [pr] [+bot]` ⚡: commit, push, open a GitHub PR if there is none, and review it; then watch the PR in this session for up to 7 days, pushing fixes for review feedback and failing checks. Effort defaults to `high`, `+bot` also reads that bot's comments, `/ship stop` ends the watch
+- `/steward [pr] [+bot]` · `/ship:steward` ⚡: watch your open GitHub PR and push fixes, without `/ship`'s review; it acts on review feedback and failing checks in this session for up to 7 days. `/steward stop` ends the watch
 - `/autofix-pr [prompt]` ⚡ ☁️: watch a PR, push fixes when CI fails
 
 ## Manage the conversation
