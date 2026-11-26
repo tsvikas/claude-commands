@@ -245,8 +245,8 @@ Claude loads these on its own when a task calls for them; type one to load it up
 - `/init` ⚡: generate CLAUDE.md for a project
 - `/memory`: edit CLAUDE.md / rules files, toggle auto-memory (project-scoped)
 - `/run-skill-generator` ⚡: teach `/run` and `/verify` how to build, launch and drive this project
-- `/team-onboarding` ⚡: onboarding guide for teammates
 - `/design-sync [hint]` ⚡: sync a React design system to Claude Design
+- `/team-onboarding` ⚡: onboarding guide for teammates
 
 ## Inspect & diagnose
 

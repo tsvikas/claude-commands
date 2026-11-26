@@ -54,7 +54,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Project setup](claude-commands.md#project-setup)
 
-- `/init`, `/memory`, `/run-skill-generator`, `/team-onboarding`, `/design-sync`
+- `/init`, `/memory`, `/run-skill-generator`, `/design-sync`, `/team-onboarding`
 
 ## [Inspect & diagnose](claude-commands.md#inspect--diagnose)
 
