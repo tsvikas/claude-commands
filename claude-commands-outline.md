@@ -45,7 +45,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Artifacts](claude-commands.md#artifacts)
 
-- `/artifacts`, `Ctrl+]`, `/design`, `/slides`
+- `/artifacts`, `Ctrl+]`, `/design`, `/slides`, `/whiteboard`, `/motion`
 
 ## [Specialist skills](claude-commands.md#specialist-skills)
 

@@ -18,7 +18,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Manage the conversation](#manage-the-conversation) — context, compact, clear, branch, rewind, copy, export
 - [Manage sessions](#manage-sessions) — recap, rename, resume, teleport, background, desktop, Remote Control, exit
 - [Delegate & automate](#delegate--automate) — subagents, forks, workflows, goals, loops, scheduled runs
-- [Artifacts](#artifacts) — artifacts, design, slides
+- [Artifacts](#artifacts) — artifacts, design, slides, whiteboard, motion
 - [Specialist skills](#specialist-skills) — reference docs, Claude API
 - [Project setup](#project-setup) — CLAUDE.md, init, memory, approvals, design sync
 - [Inspect & diagnose](#inspect--diagnose) — cost, status, doctor, feedback
@@ -209,6 +209,8 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 - `Ctrl+]`: reopen the last Artifact
 - `/design [brief]` ⚡ ☁️: draft a canvas of editable UI artboards, published as an Artifact; tweak one by hand, then tell Claude which to implement (research preview, Pro/Max/Team/Enterprise)
 - `/slides [brief]` ⚡ ☁️: turn a brief into a slide deck, published as an Artifact; you edit and present it in the browser
+- `/whiteboard [brief]` ⚡ ☁️: turn a brief into a whiteboard, published as an Artifact (when your organization has the Whiteboards template on)
+- `/motion [brief]` ⚡ ☁️: turn a brief into an animation, published as an Artifact (Desktop app and cloud sessions, Team/Enterprise)
 
 ## Specialist skills
 
