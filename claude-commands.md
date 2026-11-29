@@ -107,6 +107,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `Ctrl+↑`/`Ctrl+↓` · `Alt+↑`/`Alt+↓` (in the diff panel): scroll its file list
 - `/focus`: focus view: last prompt + tool summary + response (fullscreen mode, persists via `viewMode`)
 - `Ctrl+O`: toggle the verbose transcript
+- `/` (in the verbose transcript): search the conversation; `n`/`N` jump between matches (fullscreen mode)
 - `v` (in the verbose transcript): open the conversation in `$VISUAL` or `$EDITOR` (fullscreen mode)
 - `[` (in the verbose transcript): write the conversation to the terminal's scrollback, to search it there (fullscreen mode)
 - `Tab` (on Yes or No in a permission prompt): add a comment to your answer

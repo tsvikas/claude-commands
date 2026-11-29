@@ -17,7 +17,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 ## [While Claude works](claude-commands.md#while-claude-works)
 
 - **Act on the running turn:** `Esc`, `Ctrl+B`, `Ctrl+X Enter`, `Ctrl+Enter`, `Up`, `ultrathink` (typed while Claude works), `/btw`
-- **See what it is doing:** `/diff`, `Ctrl+X B`, `Ctrl+↑` / `Ctrl+↓`, `/focus`, `Ctrl+O`, `v`, `[`, `Tab` (on Yes or No in a permission prompt), `Ctrl+T`, `Ctrl+L`, `PgUp` / `PgDn`, `Ctrl+Home` / `Ctrl+End`, `Ctrl+X Tab`, `Ctrl+X Ctrl+A`, `Ctrl+X ←`, `Ctrl+X →`, `Ctrl+X X`
+- **See what it is doing:** `/diff`, `Ctrl+X B`, `Ctrl+↑` / `Ctrl+↓`, `/focus`, `Ctrl+O`, `/`, `v`, `[`, `Tab` (on Yes or No in a permission prompt), `Ctrl+T`, `Ctrl+L`, `PgUp` / `PgDn`, `Ctrl+Home` / `Ctrl+End`, `Ctrl+X Tab`, `Ctrl+X Ctrl+A`, `Ctrl+X ←`, `Ctrl+X →`, `Ctrl+X X`
 
 ## [Check the work](claude-commands.md#check-the-work)
 
