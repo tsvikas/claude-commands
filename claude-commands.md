@@ -45,13 +45,14 @@ Switching model, or turning fast mode on for the first time, also re-reads the w
 `/advisor`, `/output-style` and `/effort` keep the prompt cache.
 
 - `/effort [level|auto|status]` · `←`/`→` (in the model picker): set the effort level for the current model: low/medium/high/xhigh/max (max is session-only). `status` prints it. `s` in the picker: this session only
+- `Shift+Up` / `Shift+Down` · `Ctrl+X =` / `Ctrl+X -`: raise or lower the effort level, up to xhigh (session-only)
 - `/effort ultracode [on|off]` · `Tab` (in the `/effort` slider): plan a workflow for every substantive task, at the current effort level (session-only)
 - `/advisor [model|off]`: second model for guidance
 - `/output-style [style]`: switch output style: default, proactive, concise, explanatory, learning; saved for this project, in `.claude/settings.local.json`
 
 ### What Claude may do, and where
 
-- `Shift+Tab`: cycle permission modes: auto (the default), manual, auto-accept edits, plan (like `/plan`)
+- `Shift+Tab` · `Alt+M` (Windows without VT input mode): cycle permission modes: auto (the default), manual, auto-accept edits, plan (like `/plan`)
 - `/plan`: enter plan mode (read/explore only)
 - `/plan <task>` ⚡: enter plan mode and start planning the task immediately
 - `/cd <path>`: move the session to a new working directory; its project config takes effect
@@ -70,18 +71,19 @@ Switching model, or turning fast mode on for the first time, also re-reads the w
 
 ### Editing
 
-The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl+K`/`Ctrl+U`, `Ctrl+W`/`Alt+D`, `Ctrl+Y`/`Alt+Y`.
+The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl+K`/`Ctrl+U`, `Ctrl+W`/`Alt+D`, `Ctrl+D` (with text in the prompt), `Ctrl+Y`/`Alt+Y`.
 
-- `Shift+Enter` · `Ctrl+J` · `\ Enter`: newline (`Shift+Enter` needs `/terminal-setup` in some terminals)
+- `Shift+Enter` · `Ctrl+J` · `\ Enter` · `Alt+Enter`: newline (`Shift+Enter` needs `/terminal-setup` in some terminals, `Alt+Enter` needs Option as Meta on macOS)
+- `Tab` (with a suggestion showing): accept the autocomplete or the suggested prompt
 - `Tab` (after a `/` typed mid-prompt): list the matching commands
 - `Space` (hold or tap): dictate a prompt (needs `/voice` on)
-- `Ctrl+Shift+-`: undo input edit
+- `Ctrl+Shift+-` · `Ctrl+_`: undo input edit
 - `Ctrl+V` · `Alt+V` (Windows and WSL) · `Cmd+V` (iTerm2): paste images
 - `Ctrl+S`: stash or restore prompt
-- `Up` / `Down`: prompt history
+- `Up` / `Down` · `Ctrl+P` / `Ctrl+N`: prompt history
 - `Ctrl+R`: search prompt history
 - `Esc Esc` (with text in the prompt, nothing running) · `Ctrl+C` (nothing running): clear input; `Up` to recover
-- `Ctrl+G`: edit prompt in `$EDITOR`
+- `Ctrl+G` · `Ctrl+X Ctrl+E`: edit prompt in `$EDITOR`
 
 ## While Claude works
 
@@ -89,7 +91,9 @@ The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl
 
 - `Esc` · `Ctrl+C`: interrupt Claude
 - `Ctrl+B` · `Ctrl+X Ctrl+B`: background running tasks
+- `Ctrl+X Enter`: queue the message; it waits its turn and never interrupts
 - `Ctrl+Enter` · `Ctrl+X Ctrl+S`: send queued messages now; running tasks move to the background
+- `Up` (with messages queued): take them back into the prompt, to edit or drop
 - `ultrathink` (typed while Claude works): raise the rest of the running turn to xhigh effort
 - `/btw [question]` ⚡: ask a side question without adding to the conversation. With no argument, opens previous answers (`f` in an answer continues it in a forked subagent)
 
@@ -103,7 +107,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `/focus`: focus view: last prompt + tool summary + response (fullscreen mode, persists via `viewMode`)
 - `Ctrl+O`: toggle the verbose transcript
 - `Ctrl+T`: toggle Claude's to-do checklist on older models; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` brings it back on the latest
-- `Ctrl+L`: redraw the screen
+- `Ctrl+L` · `Cmd+K`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
 - `Ctrl+Home`/`Ctrl+End`: jump to the conversation's start or end (fullscreen mode)
 - `Ctrl+X Tab`: move focus to the band, then each pane, then the prompt

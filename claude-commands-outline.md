@@ -6,17 +6,17 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 ## [Set how Claude runs](claude-commands.md#set-how-claude-runs)
 
 - **Set at the start:** `/model`, `/fast`, `Alt+T`
-- **Change any time:** `/effort`, `/effort ultracode`, `/advisor`, `/output-style`
+- **Change any time:** `/effort`, `Shift+Up` / `Shift+Down`, `/effort ultracode`, `/advisor`, `/output-style`
 - **What Claude may do, and where:** `Shift+Tab`, `/plan`, `/plan <task>`, `/cd`, `/add-dir`
 
 ## [Write the prompt](claude-commands.md#write-the-prompt)
 
 - **In the message:** `@file` / `@dir` / `@server:resource`, `@session-name`, `!<cmd>`, `/skill-a /skill-b`, `ultrathink`, `:name:`
-- **Editing:** `Shift+Enter`, `Tab`, `Space`, `Ctrl+Shift+-`, `Ctrl+V`, `Ctrl+S`, `Up` / `Down`, `Ctrl+R`, `Esc Esc` (with text in the prompt, nothing running), `Ctrl+G`
+- **Editing:** `Shift+Enter`, `Tab` (with a suggestion showing), `Tab` (after a `/` typed mid-prompt), `Space`, `Ctrl+Shift+-`, `Ctrl+V`, `Ctrl+S`, `Up` / `Down`, `Ctrl+R`, `Esc Esc` (with text in the prompt, nothing running), `Ctrl+G`
 
 ## [While Claude works](claude-commands.md#while-claude-works)
 
-- **Act on the running turn:** `Esc`, `Ctrl+B`, `Ctrl+Enter`, `ultrathink` (typed while Claude works), `/btw`
+- **Act on the running turn:** `Esc`, `Ctrl+B`, `Ctrl+X Enter`, `Ctrl+Enter`, `Up`, `ultrathink` (typed while Claude works), `/btw`
 - **See what it is doing:** `/diff`, `Ctrl+X B`, `Ctrl+↑` / `Ctrl+↓`, `/focus`, `Ctrl+O`, `Ctrl+T`, `Ctrl+L`, `PgUp` / `PgDn`, `Ctrl+Home` / `Ctrl+End`, `Ctrl+X Tab`, `Ctrl+X Ctrl+A`, `Ctrl+X ←`, `Ctrl+X →`, `Ctrl+X X`
 
 ## [Check the work](claude-commands.md#check-the-work)
