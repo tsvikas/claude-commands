@@ -103,7 +103,6 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `/focus`: focus view: last prompt + tool summary + response (fullscreen mode, persists via `viewMode`)
 - `Ctrl+O`: toggle the verbose transcript
 - `Ctrl+E` (in the verbose transcript): expand all content
-- `Ctrl+E` (in a permission dialog): toggle explanation (not in Bash / PowerShell prompts)
 - `Ctrl+T`: toggle Claude's to-do checklist on older models; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` brings it back on the latest
 - `Ctrl+L`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
