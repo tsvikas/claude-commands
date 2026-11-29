@@ -34,7 +34,7 @@ Also in here: [what ultracode actually does](#what-ultracode-does).
 ### Set at the start
 
 Changing one of these mid-conversation makes the next turn slower.
-Switching model, or turning fast mode on for the first time, also re-reads the whole conversation with no prompt-cache hits, so that turn costs more.
+Switching model, or first turning on fast mode, also re-reads the whole conversation uncached, so that turn costs more.
 
 - `/model [model]` · `Alt+P`: switch model. In the picker, `←`/`→` set the effort and `s` keeps the choice to this session
 - `/fast [on|off]` · `Alt+O`: fast mode toggle
@@ -62,8 +62,8 @@ Switching model, or turning fast mode on for the first time, also re-reads the w
 ### In the message
 
 - `@file` / `@dir` / `@server:resource`: inline a file's content, a directory listing, or an MCP resource
-- `@session-name`: mention another Claude Code session; Claude then reaches it with `SendMessage`
-- `!<cmd>` (message prefix): run a shell command directly. Output lands in the conversation *and* Claude responds to it (costs a turn)
+- `@session-name`: name another session for Claude to message
+- `!<cmd>` (message prefix): run a shell command directly. Output lands in the conversation and Claude responds to it (costs a turn)
 - `/skill-a /skill-b <text>`: stack up to 6 skills at the start of a message; the trailing text goes to each
 - `ultrathink`: ask for deeper reasoning and run this turn at xhigh effort
 - `:name:`: emoji shortcode autocomplete in the prompt
@@ -125,7 +125,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 ### Review the change
 
 - `/code-review [effort-level] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path]` · `/review` · `/ship:review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`
-- `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). On a github.com PR target, `--post` preselects posting the findings to the PR
+- `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). `--post` preselects posting the findings to a github.com PR
 - `/simplify [target]` ⚡: simplify the code (runs 4 parallel agents: reuse, simplify, efficiency, abstraction level)
 - `/security-review` ⚡: review the local changes for injection / auth / data-exposure risks
 
@@ -134,7 +134,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `/run` ⚡: launch and drive the project to see a change working
 - `/verify` (no project `verify` skill) ⚡: run the project e2e and verify its behavior; then save what worked as a project `verify` skill. Runs only when you call it
 - `/verify` (with a project `verify` skill) ⚡: verify by following the saved recipe. Claude also runs it before committing code changes
-- `/claude-in-chrome [task]` ⚡: have Claude carry out a task in your browser — test a web app, read console logs, fill forms, extract data from pages
+- `/claude-in-chrome [task]` ⚡: carry out a task in your browser — test a web app, read console logs, fill forms, extract data
 
 ### Ship it
 
@@ -146,9 +146,9 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 - `/context [all]`: visualize context usage
 - `/compact [instructions]` ⚡: summarize conversation to free context
-- `/autocompact [auto|<tokens>]`: how full context gets before auto-compaction kicks in (e.g. `500k`); saved for the current model, so each model keeps its own
+- `/autocompact [auto|<tokens>]`: how full context gets before auto-compaction kicks in (e.g. `500k`); saved per model
 - `/clear [name]` · `/reset` · `/new`: start fresh (also starts a new session)
-- `/branch [name]`: branch the conversation: you switch to a new session (with that name); the original is preserved (return to it with `/resume`)
+- `/branch [name]`: branch the conversation: you switch to a new session; `/resume` returns to the original
 - `Esc Esc` (on an empty prompt, nothing running) · `/rewind` · `/checkpoint` · `/undo`: rewind the conversation/code to a previous point, or summarize from or up to it
 - `/copy [N]`: copy Nth-latest response (pick code blocks or quoted text interactively)
 - `/export [filename]`: export conversation as plain text
@@ -178,22 +178,22 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 ### Pick up another
 
 - `/resume [ended-session]` · `/continue`: switch to a past conversation; the current one is saved and can be resumed later. `Space` in the picker previews one without switching
-- `/resume [background-session]` · `/continue`: attach to a background session that is still running; the current conversation moves to the background
+- `/resume [background-session]` · `/continue`: attach to a running background session, backgrounding the current one
 - `/teleport` · `/tp`: copy a claude.ai web session into the terminal (not synced)
 
 ### Move or mirror this one
 
-Background sessions run without a terminal, so they keep working after you close it.
+Background sessions keep working after you close the terminal.
 From the shell, `claude attach <id|name>` reattaches to one; `claude --help` also lists `logs`, `stop`, `respawn`, `rm`.
 
 - `←` (on an empty prompt): background or detach the session, then open agent view (your background sessions)
 - `/background [prompt]` · `/bg` ⚡: detach this session to run as a background agent, freeing the terminal
 - `/desktop` · `/app`: continue in the desktop app
-- `/remote-control [name]` · `/rc`: expose this local session to claude.ai; it runs here and the conversation is mirrored both ways
+- `/remote-control [name]` · `/rc`: expose this local session to claude.ai; it runs here, mirrored both ways
 
 ### End it
 
-- `Ctrl+C` (twice, nothing running) · `Ctrl+D` (twice, on an empty prompt) · `/exit` · `/quit`: exit CLI (in an attached background session: detaches and leaves it running)
+- `Ctrl+C` (twice, nothing running) · `Ctrl+D` (twice, on an empty prompt) · `/exit` · `/quit`: exit CLI (or detach from a background session)
 - `/stop`: stop the current background session (keeps the worktree)
 - `Ctrl+Z`: suspend Claude Code to your shell; `fg` resumes it (Unix)
 
@@ -218,14 +218,14 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 
 ### See what is running, and control it
 
-- `/tasks` · `/bashes`: view everything running in the background, and finished subagents; reopen one to message it, `t` teleports into a cloud session. Also lists scheduled tasks, `/loop` wakeups, the goal and forks, and shows the model and effort level each subagent ran on
+- `/tasks` · `/bashes`: view everything running in the background, and finished subagents; reopen one to message it, `t` teleports into a cloud session. Also lists scheduled tasks, `/loop` wakeups, the goal and forks, and each subagent's model and effort level
 - `Ctrl+X Ctrl+K` (twice): stop all background subagents; also turns off artifact auto-replies for the rest of the session
 - `/workflows`: workflow progress view (`r` restarts an agent, `s` saves the run as a command)
 - `/list-agents` · `/peers`: list names for everything Claude can message (subagents, teammates, other sessions)
 
 ## Artifacts
 
-- `/artifacts`: list Artifacts you own or that were shared with you; then attach one to the session, open it in the browser, or copy its link
+- `/artifacts`: list your own and shared Artifacts; then attach one to the session, open it in the browser, or copy its link
 - `Ctrl+]`: reopen the last Artifact
 - `/design [brief]` ⚡ ☁️: draft a canvas of editable UI artboards, published as an Artifact; tweak one by hand, then tell Claude which to implement (research preview, Pro/Max/Team/Enterprise)
 - `/slides [brief]` ⚡ ☁️: turn a brief into a slide deck, published as an Artifact; you edit and present it in the browser
@@ -236,11 +236,11 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 
 ### Reference
 
-Claude loads these on its own when a task calls for them; type one to load it up front.
+Claude loads these on its own when needed; type one to load it up front.
 
 - `/dataviz [request]` ⚡: chart / dashboard design guidance
-- `/workflow-authoring` ⚡: the dynamic-workflow script reference — API, resume behavior, quality patterns. Run it by hand before editing a saved one
-- `/plugin-authoring` ⚡: the reference for writing a mod; a mod is a plugin that adds panes, commands and tool-call rules
+- `/workflow-authoring` ⚡: the dynamic-workflow script reference — API, resume behavior, quality patterns
+- `/plugin-authoring` ⚡: reference for writing a mod: a plugin that adds panes, commands and tool-call rules
 - `/artifact-diagramming` ⚡: diagramming guidance for artifacts — when a diagram helps, and inline SVG that reads in light and dark themes
 - `/artifact-capabilities` ⚡: what a published artifact can do at runtime: call your connectors, offer a file download; also which of those your account has
 
@@ -276,8 +276,8 @@ Claude loads these on its own when a task calls for them; type one to load it up
 ## Inspect & diagnose
 
 - `/usage` · `/cost` · `/stats`: session cost and plan limits; also breakdowns per skill, agent and `/loop`, plus prompt-cache hit ratio. `f` applies the fixes its warnings name
-- `/status`: version, model, account, connectivity; also session kind and whether GitHub is connected for cloud sessions, and setup problems: broken agent, skill and command files, keybinding errors, hook matchers that never match
-- `/doctor` · `/checkup` ⚡: setup checkup that diagnoses issues and can fix them; they include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
+- `/status`: version, model, account, connectivity; also session kind, GitHub connection for cloud sessions, and setup problems in agent, skill and command files, keybindings and hook matchers
+- `/doctor` · `/checkup` ⚡: setup checkup that proposes fixes; issues include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
 - `/doctor prompt-audit [path]` ⚡: audit CLAUDE.md files, skills, agents and commands for prompting written for older models
 - `/skill-doctor`: which of your loaded skills go unused and what each costs in context, so you can prune them (needs feature-flag fetching)
 - `/debug [description]` ⚡: enable debug logging and troubleshoot
@@ -319,14 +319,14 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 - `/tui [classic|fullscreen]`: switch renderer; relaunches with the conversation intact. With no argument, prints the active one
 - `/scroll-speed`: mouse wheel speed (fullscreen mode)
 - `/keybindings`: open keyboard shortcuts file
-- `/voice [hold|tap|off]`: voice dictation mode; once on, use `Space` to dictate. With no argument, toggles it
+- `/voice [hold|tap|off]`: voice dictation with `Space`. With no argument, toggles it
 
 ### Account & plan
 
 - `/login` / `/logout`: Anthropic account sign in/out
 - `/upgrade`: switch to higher plan tier
 - `/usage-credits`: configure usage credits for when you hit a limit
-- `/rate-limit-options`: what to do when a usage limit blocks a request — wait and continue automatically at reset, add credits, upgrade
+- `/rate-limit-options`: what to do when a usage limit blocks you — auto-continue at reset, add credits, upgrade
 - `/privacy-settings`: view/update privacy settings
 
 ### One-time integrations
@@ -383,7 +383,7 @@ Intermediate results stay in script variables, only the final answer lands in co
 
 ## Beyond slash commands
 
-Other parts of Claude Code worth getting to know, each with its own reference:
+Other parts of Claude Code worth knowing:
 
 - the `claude` CLI (flags and subcommands): <https://code.claude.com/docs/en/cli-reference>
 - permission rules (wildcards, `domain:` and MCP forms, what is auto-allowed): <https://code.claude.com/docs/en/permissions>
