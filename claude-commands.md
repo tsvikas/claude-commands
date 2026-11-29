@@ -16,7 +16,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [While Claude works](#while-claude-works) — stop, background, send now, side question, transcript, diff, focus view
 - [Check the work](#check-the-work) — reviews, simplify, run, verify, browser tasks, PRs
 - [Manage the conversation](#manage-the-conversation) — context, compact, clear, branch, rewind, copy, export
-- [Manage sessions](#manage-sessions) — recap, rename, resume, teleport, background, desktop, Remote Control, exit
+- [Manage sessions](#manage-sessions) — launch flags, recap, rename, resume, teleport, background, desktop, Remote Control, exit
 - [Delegate & automate](#delegate--automate) — subagents, forks, workflows, goals, loops, scheduled runs
 - [Artifacts](#artifacts) — artifacts, design, slides, whiteboard, motion
 - [Specialist skills](#specialist-skills) — reference docs, Claude API
@@ -154,6 +154,20 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `/export [filename]`: export conversation as plain text
 
 ## Manage sessions
+
+### Start from the shell
+
+- `claude ["request"]`: start a session, with a first request; without one, opens an empty prompt
+- `claude -c`: continue the most recent conversation in this directory
+- `claude -r [session]`: resume a session by ID or name
+- `claude --from-pr [pr]`: resume a session linked to a PR, by number or URL
+- `claude --teleport [session]`: copy a cloud session into the terminal, with its branch; run it in a checkout of the same repository
+- `claude -w [name]`: start in a new git worktree; `#<number>` or a PR URL starts from that PR
+- `claude -p "<request>"` ⚡: print the response and exit
+- `claude --bg "<request>"` ⚡: start a session in the background, freeing the terminal; prints its ID
+- `claude --cloud "<task>"` ⚡ ☁️: create a cloud session for a task
+- `claude --safe-mode`: start with all customizations off, to troubleshoot a broken setup
+- `claude agents`: open agent view (your background sessions)
 
 ### Recognize this one
 
