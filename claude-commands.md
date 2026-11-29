@@ -91,7 +91,7 @@ The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl
 - `Ctrl+B` · `Ctrl+X Ctrl+B`: background running tasks
 - `Ctrl+Enter` · `Ctrl+X Ctrl+S`: send queued messages now; running tasks move to the background
 - `ultrathink` (typed while Claude works): raise the rest of the running turn to xhigh effort
-- `/btw [question]` ⚡: ask a side question without adding to the conversation. With no argument, opens previous answers (`Shift+←`/`Shift+→` browse, `c` copies, `f` forks)
+- `/btw [question]` ⚡: ask a side question without adding to the conversation. With no argument, opens previous answers (`f` in an answer continues it in a forked subagent)
 
 ### See what it is doing
 
@@ -102,7 +102,6 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `Ctrl+↑`/`Ctrl+↓` · `Alt+↑`/`Alt+↓` (in the diff panel): scroll its file list
 - `/focus`: focus view: last prompt + tool summary + response (fullscreen mode, persists via `viewMode`)
 - `Ctrl+O`: toggle the verbose transcript
-- `Ctrl+E` (in the verbose transcript): expand all content
 - `Ctrl+T`: toggle Claude's to-do checklist on older models; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` brings it back on the latest
 - `Ctrl+L`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
@@ -204,7 +203,7 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 
 ## Artifacts
 
-- `/artifacts`: list Artifacts you own or that were shared with you; then attach one to the session (`Enter`), open it in the browser, or copy its link
+- `/artifacts`: list Artifacts you own or that were shared with you; then attach one to the session, open it in the browser, or copy its link
 - `Ctrl+]`: reopen the last Artifact
 - `/design [brief]` ⚡ ☁️: draft a canvas of editable UI artboards, published as an Artifact; tweak one by hand, then tell Claude which to implement (research preview, Pro/Max/Team/Enterprise)
 - `/slides [brief]` ⚡ ☁️: turn a brief into a slide deck, published as an Artifact; you edit and present it in the browser
