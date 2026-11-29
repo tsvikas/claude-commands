@@ -72,6 +72,7 @@ Switching model, or turning fast mode on for the first time, also re-reads the w
 ### Editing
 
 The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl+K`/`Ctrl+U`, `Ctrl+W`/`Alt+D`, `Ctrl+D` (with text in the prompt), `Ctrl+Y`/`Alt+Y`.
+For vim keys, set Editor mode in `/config`.
 
 - `Shift+Enter` · `Ctrl+J` · `\ Enter` · `Alt+Enter`: newline (`Shift+Enter` needs `/terminal-setup` in some terminals, `Alt+Enter` needs Option as Meta on macOS)
 - `Tab` (with a suggestion showing): accept the autocomplete or the suggested prompt
