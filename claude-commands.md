@@ -379,7 +379,7 @@ Intermediate results stay in script variables, only the final answer lands in co
 - Size: Claude aims for under 10 agents per run (medium), or under 5 on Pro plans (small); change it with Dynamic workflow size in `/config`.
 - Cost: a run can spend far more than the same task in conversation. Gauge on a small slice first, and check `/model` before a large run, agents inherit the session model.
 - Usage limit: a run that hits it pauses and resumes at reset.
-- Workflow subagents always run in acceptEdits mode with your tool allowlist, regardless of session permission mode.
+- Permissions: subagents use the session's permission mode and your permission rules.
 
 ## Beyond slash commands
 
