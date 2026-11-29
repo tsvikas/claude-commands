@@ -289,7 +289,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 - `/reload-plugins [--force]`: reload active plugins, when a change didn't take effect on its own
 - `/skills`: list skills, toggle visibility
 - `/reload-skills`: re-scan skill directories
-- `/mcp [reconnect|enable|disable [<server>|all]]`: manage MCP server connections
+- `/mcp [reconnect (<server>|all)|enable|disable [<server>|all]]`: manage MCP server connections
 - `/hooks`: view/edit hook configurations (user and project scope)
 
 ### Look & input
