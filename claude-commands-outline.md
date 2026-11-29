@@ -31,7 +31,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Manage sessions](claude-commands.md#manage-sessions)
 
-- **Start from the shell:** `claude`, `claude -c`, `claude -r`, `claude --from-pr`, `claude --teleport`, `claude -w`, `claude -p "<request>"`, `claude --bg "<request>"`, `claude --cloud "<task>"`, `claude --safe-mode`, `claude agents`
+- **Start from the shell:** `claude "<request>"`, `claude -c`, `claude -r`, `claude --from-pr`, `claude --teleport`, `claude -w`, `claude -p "<request>"`, `claude --bg "<request>"`, `claude --cloud "<task>"`, `claude --safe-mode`, `claude agents`
 - **Recognize this one:** `/recap`, `/rename`, `/color`
 - **Pick up another:** `/resume [ended-session]`, `/resume [background-session]`, `/teleport`
 - **Move or mirror this one:** `←`, `/background`, `/desktop`, `/remote-control`

@@ -158,7 +158,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 ### Start from the shell
 
-- `claude ["request"]`: start a session, with a first request; without one, opens an empty prompt
+- `claude "<request>"` ⚡: start a session with a first request
 - `claude -c`: continue the most recent conversation in this directory
 - `claude -r [session]`: resume a session by ID or name
 - `claude --from-pr [pr]`: resume a session linked to a PR, by number or URL
