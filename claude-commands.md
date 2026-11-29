@@ -45,7 +45,6 @@ Switching model, or turning fast mode on for the first time, also re-reads the w
 `/advisor`, `/output-style` and `/effort` keep the prompt cache.
 
 - `/effort [level|auto|status]` · `←`/`→` (in the model picker): set the effort level for the current model: low/medium/high/xhigh/max (max is session-only). `status` prints it. `s` in the picker: this session only
-- `Shift+Up` / `Shift+Down` · `Ctrl+X =` / `Ctrl+X -`: raise or lower the effort level, up to xhigh (session-only)
 - `/effort ultracode [on|off]` · `Tab` (in the `/effort` slider): plan a workflow for every substantive task, at the current effort level (session-only)
 - `/advisor [model|off]`: second model for guidance
 - `/output-style [style]`: switch output style: default, proactive, concise, explanatory, learning; saved for this project, in `.claude/settings.local.json`
@@ -409,6 +408,9 @@ Not out yet at 2.1.332 - re-check at each refresh; they go in the sheet when the
 /send-to-project  - send the session to a Claude Project; only the user can run it. In
    the / menu of some accounts, behind the tengu_amber_tributary_dotterel flag, off by
    default; the docs say Projects are not in the terminal CLI
+Shift+Up/Shift+Down, Ctrl+X =/Ctrl+X -  - raise or lower the effort level, up to xhigh
+   (session-only). On for some accounts, behind the tengu_velvety_kay flag, off by
+   default; not in the docs
 
 /artifact-design, /keybindings-help  - bundled skills registered userInvocable:!1
    at 2.1.286: reference for Claude to load, absent from the docs table and from

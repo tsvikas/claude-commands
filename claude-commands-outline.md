@@ -6,7 +6,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 ## [Set how Claude runs](claude-commands.md#set-how-claude-runs)
 
 - **Set at the start:** `/model`, `/fast`, `Alt+T`
-- **Change any time:** `/effort`, `Shift+Up` / `Shift+Down`, `/effort ultracode`, `/advisor`, `/output-style`
+- **Change any time:** `/effort`, `/effort ultracode`, `/advisor`, `/output-style`
 - **What Claude may do, and where:** `Shift+Tab`, `/plan`, `/plan <task>`, `/cd`, `/add-dir`
 
 ## [Write the prompt](claude-commands.md#write-the-prompt)
