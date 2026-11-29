@@ -81,7 +81,7 @@ The usual Bash line-editing keys work: `Ctrl+A`/`Ctrl+E`, `Alt+B`/`Alt+F`, `Ctrl
 - `Ctrl+V` · `Alt+V` (Windows and WSL) · `Cmd+V` (iTerm2): paste images
 - `Ctrl+S`: stash or restore prompt
 - `Up` / `Down` · `Ctrl+P` / `Ctrl+N`: prompt history
-- `Ctrl+R`: search prompt history
+- `Ctrl+R`: search prompt history; `Ctrl+S` there cycles the scope: session, project, everywhere (fullscreen mode)
 - `Esc Esc` (with text in the prompt, nothing running) · `Ctrl+C` (nothing running): clear input; `Up` to recover
 - `Ctrl+G` · `Ctrl+X Ctrl+E`: edit prompt in `$EDITOR`
 
@@ -106,6 +106,9 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `Ctrl+↑`/`Ctrl+↓` · `Alt+↑`/`Alt+↓` (in the diff panel): scroll its file list
 - `/focus`: focus view: last prompt + tool summary + response (fullscreen mode, persists via `viewMode`)
 - `Ctrl+O`: toggle the verbose transcript
+- `v` (in the verbose transcript): open the conversation in `$VISUAL` or `$EDITOR` (fullscreen mode)
+- `[` (in the verbose transcript): write the conversation to the terminal's scrollback, to search it there (fullscreen mode)
+- `Tab` (on Yes or No in a permission prompt): add a comment to your answer
 - `Ctrl+T`: toggle Claude's to-do checklist on older models; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` brings it back on the latest
 - `Ctrl+L` · `Cmd+K`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
@@ -297,7 +300,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 ### Look & input
 
 - `/statusline` ⚡: configure the status line (describe it, or auto-configure from your shell prompt)
-- `/theme`: color theme
+- `/theme`: color theme; `Ctrl+T` in the picker toggles syntax highlighting in code blocks
 - `/tui [classic|fullscreen]`: switch renderer; relaunches with the conversation intact. With no argument, prints the active one
 - `/scroll-speed`: mouse wheel speed (fullscreen mode)
 - `/keybindings`: open keyboard shortcuts file
