@@ -177,7 +177,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 ### Pick up another
 
-- `/resume [ended-session]` · `/continue`: switch to a past conversation; the current one is saved and can be resumed later
+- `/resume [ended-session]` · `/continue`: switch to a past conversation; the current one is saved and can be resumed later. `Space` in the picker previews one without switching
 - `/resume [background-session]` · `/continue`: attach to a background session that is still running; the current conversation moves to the background
 - `/teleport` · `/tp`: copy a claude.ai web session into the terminal (not synced)
 
