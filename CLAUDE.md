@@ -14,7 +14,7 @@ Make Claude Code's day-to-day surface visible, so you learn what the tool can do
 What gets a line:
 
 - **Complete:** every slash command, every key (except the ones every text box has), and every piece of message syntax. These are what you touch while working, and they expose the most UI.
-- **Curated, a taste of the most useful:** surfaces too big to list in full, such as `claude` launch flags (`-c`, `-r`, `-w`, `-p`, `claude agents`, starting with a first request) and what you can ask Claude to do through its built-in tools (watch a log, remind you later, message another session).
+- **Curated, a taste of the most useful:** surfaces too big to list in full, such as `claude` launch flags (`-c`, `-r`, `-w`, `-p`, `--from-pr`, `--teleport`, `--bg`, `--cloud`, `--safe-mode`, `claude agents`, starting with a first request) and what you can ask Claude to do through its built-in tools (watch a log, remind you later, message another session).
 - **One line and a pointer:** a mode with its own key set, such as vim mode ("turn it on with ...").
 - **Linked, not listed:** what you set once and forget: settings, env vars, and subsystem internals like hooks and permissions.
 
