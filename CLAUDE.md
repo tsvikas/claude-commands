@@ -50,6 +50,9 @@ The sheet covers what ships in the binary and that a user types, presses or asks
 - Before writing a line, find how the sheet already says that kind of thing and fit the pattern, such as "(fullscreen mode)" for a requirement.
 - A long line that packs several cases is a candidate for one line per case. Suggest the split.
 - A substantial addition gets its own line, stated as its gist, rather than a clause on an existing line.
+- A view that shows its keys on screen, or the key that lists them, gets no lines for those keys; any other view gets all of its keys, so a partial list never looks complete.
+  Two kinds of key stay even then: one that does something its view or command does not suggest, such as opening the transcript in an editor or forking from a `/btw` answer, and one that decides what a command does, such as `s` in the `/model` picker.
+  The main prompt gets all of its keys: its `?` panel opens only when it is empty.
 - A key gets a line for each thing it does, in the section for that task. Most have one, or two next to each other; `Ctrl+C` has three, in three sections. When it does what a command does, it shares that command's line, after a `·`. A command's line may also name the key you press right after running it.
 - Sections follow one task and then widen: set how Claude runs, write the prompt, watch it work, check the result; then the conversation and the sessions around it; then other kinds of work; then the project and the tool itself; last what is read once. Within a subsection, the most-used line comes first.
 - Headings carry no numbers, so a section can move without changing any other heading or link.
