@@ -369,7 +369,7 @@ ______________________________________________________________________
 ## What ultracode does
 
 `ultracode` opts into *dynamic workflows*: instead of working turn by turn, Claude writes a JavaScript orchestration script and a runtime executes it in the background.
-It spawns dozens to hundreds of subagents (16 concurrent, 1000 per run max) while the session stays responsive.
+It spawns many subagents (16 concurrent by default, 1000 per run max) while the session stays responsive.
 Intermediate results stay in script variables, only the final answer lands in context.
 
 - Keyword form (`ultracode` in a message): run one task as a workflow. Plain "use a workflow" works too.
