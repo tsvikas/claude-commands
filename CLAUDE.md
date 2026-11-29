@@ -73,7 +73,7 @@ No single source is complete, so each refresh reads all five:
 1. The docs command table: `curl -sL https://code.claude.com/docs/en/commands.md`
    - Fetch it raw. A fetch-and-summarize tool silently drops and invents rows.
 
-   - Diff the command names against the sheet:
+   - Diff the command names against the sheet without its trailing comment, where a command noted as not out yet would count as listed:
 
      ```sh
      grep -oE '^\| `/[a-z-]+' commands.md | sed 's/| `//' | sort -u
@@ -110,6 +110,7 @@ No single source is complete, so each refresh reads all five:
 5. The installed binary: `readlink -f "$(which claude)"`
    - The tie-breaker when the docs and the CHANGELOG are vague: a command's usage string, which context a key is bound in, whether a skill is registered `userInvocable`.
    - It is about 240 MB. Search it with `/usr/bin/grep -a -o` and a short context, or with `bytes.find` in Python. Inside a Claude Code session plain `grep` is a wrapper that fails on it, and a regex with wide context times out.
+   - Go through the "Not out yet" list in the trailing comment and check whether each has shipped.
    - It shows what this version does, not the documented workflow. When the two disagree, say so in the commit body.
 
 ## The web page

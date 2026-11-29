@@ -396,11 +396,19 @@ Other parts of Claude Code worth getting to know, each with its own reference:
    since 2.1.281 it is gone from the / menu and /help; typing it still explains
 /ultraplan, /pr-comments, /vim  - removed upstream, the docs table keeps tombstone rows
 
-Registered as bundled skills at 2.1.251, but no user can type them:
-/explain-usage, /setup-cowork  - isEnabled demands CLAUDE_CODE_ENTRYPOINT=remote_cowork
-/plan-artifact  - isEnabled is hardwired to false in that build
-/artifact-components  - gated on the tengu_gable_onyx_sluice flag, off by default
-Re-check by grepping the binary for name:"..." near userInvocable:!0 and isEnabled.
+Registered as bundled skills at 2.1.332, but only a Cowork session can type them:
+/explain-usage, /setup-claude (alias /setup-cowork)  - isEnabled demands the
+   remote_cowork entrypoint
+Re-check by grepping the binary for userInvocable:!0 near isEnabled; the name beside
+them may be a minified variable, so search for the quoted name too.
+
+Not out yet at 2.1.332 - re-check at each refresh; they go in the sheet when they ship:
+/commit, /pr  - bundled skills gated on the tengu_cinder_relay flag, off by default
+/brief, Ctrl+Shift+B  - brief mode: the command needs enable_slash_command in the
+   tengu_kairos_brief_config flag, off by default
+/send-to-project  - send the session to a Claude Project; only the user can run it. In
+   the / menu of some accounts, behind the tengu_amber_tributary_dotterel flag, off by
+   default; the docs say Projects are not in the terminal CLI
 
 /artifact-design, /keybindings-help  - bundled skills registered userInvocable:!1
    at 2.1.286: reference for Claude to load, absent from the docs table and from
