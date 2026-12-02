@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.332 (2026-11-25) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.333 (2026-11-30) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -123,6 +123,8 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 ## Check the work
 
 ### Review the change
+
+A local `/code-review` follows the review-only rules in `REVIEW.md`: the root one as it is on the default branch.
 
 - `/code-review [effort-level] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path]` · `/review` · `/ship:review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`
 - `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). `--post` preselects posting the findings to a github.com PR
