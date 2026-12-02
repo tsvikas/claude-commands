@@ -267,6 +267,9 @@ Claude loads these on its own when needed; type one to load it up front.
 
 `CLAUDE.md` is read at launch from the working directory and every directory above it, plus `~/.claude/CLAUDE.md`; a subdirectory's loads when Claude reads a file there.
 `AGENTS.md` is read the same way, but only when no `CLAUDE.md` exists in the working directory or above; Project instructions in `/config` can make Claude read both.
+`CLAUDE.local.md` loads beside each `CLAUDE.md`, for your own notes on a project; keep it out of git.
+Rules in `.claude/rules/` and `~/.claude/rules/` load like `CLAUDE.md`; a rule with `paths` loads only when Claude works on matching files.
+`REVIEW.md` holds rules for `/code-review` alone; see it under [Check the work](#check-the-work).
 
 - `/init` ⚡: generate CLAUDE.md for a project
 - `/memory`: edit CLAUDE.md / rules files, toggle auto-memory (project-scoped)
