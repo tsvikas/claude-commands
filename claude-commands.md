@@ -110,7 +110,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `v` (in the verbose transcript): open the conversation in `$VISUAL` or `$EDITOR` (fullscreen mode)
 - `[` (in the verbose transcript): write the conversation to the terminal's scrollback, to search it there (fullscreen mode)
 - `Tab` (on Yes or No in a permission prompt): add a comment to your answer
-- `Ctrl+T`: toggle Claude's to-do checklist on older models; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` brings it back on the latest
+- `Ctrl+T`: toggle Claude's to-do checklist in background sessions and on older models; also in cloud sessions, and anywhere with `CLAUDE_CODE_ENABLE_TODO_TOOLS=1`
 - `Ctrl+L` · `Cmd+K`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
 - `Ctrl+Home`/`Ctrl+End`: jump to the conversation's start or end (fullscreen mode)
