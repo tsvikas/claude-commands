@@ -65,7 +65,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 - **Settings:** `/config`, `/update-config`
 - **Permissions:** `/permissions`, `/fewer-permission-prompts`, `/auto-mode-setup`, `/sandbox`
-- **Extensions:** `/plugin`, `/reload-plugins`, `/skills`, `/reload-skills`, `/mcp`, `/hooks`
+- **Extensions:** `/plugin`, `/plugin install`, `/reload-plugins`, `/skills`, `/reload-skills`, `/mcp`, `/hooks`
 - **Look & input:** `/statusline`, `/theme`, `/tui`, `/scroll-speed`, `/keybindings`, `/voice`
 - **Account & plan:** `/login` / `/logout`, `/upgrade`, `/usage-credits`, `/rate-limit-options`, `/privacy-settings`, `/access`
 - **One-time integrations:** `/import`, `/terminal-setup`, `/ide`, `/chrome`, `/mobile`, `/web-setup`, `/remote-env`, `/install-github-app`, `/install-slack-app`, `/design-login`, `/design consent`, `/design revoke`, `/setup-bedrock`, `/setup-vertex`

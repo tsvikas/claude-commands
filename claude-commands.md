@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.336 (2026-12-03) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.337 (2026-12-04) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -312,6 +312,7 @@ Skills and plugins you enable on claude.ai also load in your terminal sessions.
 MCP servers can provide skills too, listed in the `/` menu as `server:skill` (beta).
 
 - `/plugin [subcommand]`: manage plugins (list, install, enable, disable)
+- `/plugin install <git address>`: install a plugin from a git address and use it right away; takes `git@`, `https://` or `owner/repo`
 - `/reload-plugins [--force]`: reload active plugins, when a change didn't take effect on its own
 - `/skills`: list skills, toggle visibility
 - `/reload-skills`: re-scan skill directories
