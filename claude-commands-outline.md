@@ -51,7 +51,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 ## [Specialist skills](claude-commands.md#specialist-skills)
 
 - **Reference:** `/dataviz`, `/workflow-authoring`, `/plugin-authoring`, `/artifact-diagramming`, `/artifact-capabilities`
-- **Claude API projects:** `/claude-api`, `/claude-api migrate`, `/claude-api upgrade`, `/claude-api api-version`, `/claude-api managed-agents-onboard`, `/claude-api managed-agents-onboard <url>`, `/claude-api managed-agents-onboard <quickstart-name>`, `/claude-api managed-agents-secure`, `/claude-api prompt-audit`, `/claude-api cost-optimize`, `/claude-api latency-optimize`, `/claude-api build-eval`, `/claude-api hillclimb`, `/claude-api preserved-thinking-migration`
+- **Claude API projects:** `/claude-api`, `/claude-api migrate`, `/claude-api upgrade`, `/claude-api api-version`, `/claude-api managed-agents-onboard`, `/claude-api managed-agents-onboard <url>`, `/claude-api managed-agents-onboard <quickstart-name>`, `/claude-api managed-agents-secure`, `/claude-api prompt-audit`, `/claude-api harness-audit`, `/claude-api cost-optimize`, `/claude-api latency-optimize`, `/claude-api build-eval`, `/claude-api hillclimb`, `/claude-api preserved-thinking-migration`
 
 ## [Project setup](claude-commands.md#project-setup)
 
@@ -67,7 +67,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 - **Permissions:** `/permissions`, `/fewer-permission-prompts`, `/auto-mode-setup`, `/sandbox`
 - **Extensions:** `/plugin`, `/reload-plugins`, `/skills`, `/reload-skills`, `/mcp`, `/hooks`
 - **Look & input:** `/statusline`, `/theme`, `/tui`, `/scroll-speed`, `/keybindings`, `/voice`
-- **Account & plan:** `/login` / `/logout`, `/upgrade`, `/usage-credits`, `/rate-limit-options`, `/privacy-settings`
+- **Account & plan:** `/login` / `/logout`, `/upgrade`, `/usage-credits`, `/rate-limit-options`, `/privacy-settings`, `/access`
 - **One-time integrations:** `/import`, `/terminal-setup`, `/ide`, `/chrome`, `/mobile`, `/web-setup`, `/remote-env`, `/install-github-app`, `/install-slack-app`, `/design-login`, `/design consent`, `/design revoke`, `/setup-bedrock`, `/setup-vertex`
 
 ## [Updates](claude-commands.md#updates)

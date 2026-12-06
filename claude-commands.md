@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.334 (2026-12-01) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.335 (2026-12-03) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -257,6 +257,7 @@ Claude loads these on its own when needed; type one to load it up front.
 - `/claude-api managed-agents-onboard <quickstart-name>` ⚡: build a Console quickstart template, such as `deep-researcher`, with the `ant` CLI
 - `/claude-api managed-agents-secure` ⚡: compare a Managed Agent's settings with Anthropic's security guide, without changing anything
 - `/claude-api prompt-audit` ⚡: flag instructions written for older models in prompts, skills and tool descriptions
+- `/claude-api harness-audit` ⚡: flag agent harness code written for older models; proposes fixes as a diff, for loop limits, subagents and context management
 - `/claude-api cost-optimize` ⚡: profile API spend and cut it one measured change at a time
 - `/claude-api latency-optimize` ⚡: find where your API code makes people wait, and try faster settings against your eval
 - `/claude-api build-eval` ⚡: build an eval set for your Claude-powered app
@@ -314,7 +315,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 - `/reload-plugins [--force]`: reload active plugins, when a change didn't take effect on its own
 - `/skills`: list skills, toggle visibility
 - `/reload-skills`: re-scan skill directories
-- `/mcp [reconnect (<server>|all)|enable|disable [<server>|all]]`: manage MCP server connections; `enable` and `disable` with no server apply to all
+- `/mcp [(reconnect|enable|disable) (<server>|all)]`: manage MCP server connections
 - `/hooks`: view/edit hook configurations (user and project scope)
 
 ### Look & input
@@ -333,6 +334,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 - `/usage-credits`: configure usage credits for when you hit a limit
 - `/rate-limit-options`: what to do when a usage limit blocks you — auto-continue at reset, add credits, upgrade
 - `/privacy-settings`: view/update privacy settings
+- `/access`: view the verification programs your account is in, such as the Cyber Verification Program (Claude subscription)
 
 ### One-time integrations
 
