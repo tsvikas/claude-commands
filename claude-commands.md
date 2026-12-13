@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.345 (2026-12-10) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.346 (2026-12-11) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -130,6 +130,7 @@ A local `/code-review` follows the review-only rules in `REVIEW.md`: the root on
 - `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). `--post` preselects posting the findings to a github.com PR
 - `/simplify [target]` ⚡: simplify the code (runs 4 parallel agents: reuse, simplify, efficiency, abstraction level)
 - `/security-review` ⚡: review the local changes for injection / auth / data-exposure risks
+- `/eval-builder [question]` ⚡: test `/code-review` on your repository's past bugs and tune `REVIEW.md` from the results; also tests a Claude Approvals classifier (beta, Claude subscription, needs feature-flag fetching)
 
 ### Run it
 
