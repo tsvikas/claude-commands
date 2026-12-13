@@ -313,6 +313,7 @@ Skills and plugins you enable on claude.ai also load in your terminal sessions.
 MCP servers can provide skills too, listed in the `/` menu as `server:skill` (beta).
 
 - `/plugin [subcommand]`: manage plugins (list, install, enable, disable)
+- `/plugin install <plugin>@<marketplace>`: install a marketplace plugin at user scope, without a confirmation step
 - `/plugin install <git address>`: install a plugin from a git address and use it right away; takes `git@`, `https://` or `owner/repo`
 - `/reload-plugins [--force]`: reload active plugins, when a change didn't take effect on its own
 - `/skills`: list skills, toggle visibility
