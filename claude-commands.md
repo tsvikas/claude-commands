@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.341 (2026-12-09) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.345 (2026-12-10) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -23,7 +23,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Project setup](#project-setup) — CLAUDE.md, init, memory, approvals, design sync
 - [Inspect & diagnose](#inspect--diagnose) — cost, status, doctor, feedback
 - [Configure](#configure) — settings, permissions, sandbox, MCP, plugins, skills, look & feel, account, integrations
-- [Updates](#updates) — release notes, restart to apply an update
+- [Updates](#updates) — changelog, restart to apply an update
 - [Learn](#learn) — help, lessons
 - [Extras](#extras) — radio, stickers, passes
 
@@ -356,7 +356,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 
 ## Updates
 
-- `/release-notes`: changelog picker
+- `/changelog` · `/release-notes`: browse and search the release notes for each version; shows what's new since your last update
 - `/restart` · `/update`: restart Claude Code to apply an installed update; this session resumes (Pro, Max or Ultra plan; native install on macOS or Linux)
 
 ## Learn

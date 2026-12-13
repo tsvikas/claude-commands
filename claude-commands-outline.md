@@ -72,7 +72,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Updates](claude-commands.md#updates)
 
-- `/release-notes`, `/restart`
+- `/changelog`, `/restart`
 
 ## [Learn](claude-commands.md#learn)
 
