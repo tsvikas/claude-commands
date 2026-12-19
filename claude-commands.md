@@ -198,7 +198,7 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 - `←` (on an empty prompt): background or detach the session, then open agent view (your background sessions)
 - `/background [prompt]` · `/bg` ⚡: detach this session to run as a background agent, freeing the terminal
 - `/desktop` · `/app`: continue in the desktop app
-- `/remote-control [message|off]` · `/rc`: expose this local session to claude.ai; it runs here, mirrored both ways. A message also goes to Claude; `off` turns it off
+- `/remote-control [message|off]` · `/rc`: expose this local session to claude.ai; it runs here, mirrored both ways. A message turns it on and sends that message to Claude; `off` turns it off
 
 ### End it
 
