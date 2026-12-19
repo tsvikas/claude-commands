@@ -21,7 +21,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Check the work](claude-commands.md#check-the-work)
 
-- **Review the change:** `/code-review`, `/code-review ultra`, `/simplify`, `/security-review`, `/eval-builder`
+- **Review the change:** `/code-review`, `/code-review --stack`, `/code-review ultra`, `/simplify`, `/security-review`, `/eval-builder`
 - **Run it:** `/run`, `/verify` (no project `verify` skill), `/verify` (with a project `verify` skill), `/claude-in-chrome`
 - **Ship it:** `/ship`, `/steward`, `/autofix-pr`
 
