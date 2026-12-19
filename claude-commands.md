@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.348 (2026-12-15) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.349 (2026-12-16) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -56,8 +56,8 @@ Switching model, or first turning on fast mode, also re-reads the whole conversa
 - `/plan <task>` ⚡: enter plan mode and start planning the task immediately
 - `/cd <path>`: move the session to a new working directory; its project config takes effect
 - `/add-dir <path>`: add a directory without moving the session
-- `Ctrl+X Y` (after auto mode blocks a command): always allow it; Claude retries
-- `Ctrl+X O` (after auto mode blocks a command): allow it once; Claude retries
+- `Ctrl+X Y` (after auto mode blocks a command, or the sandbox a site): always allow it; Claude retries
+- `Ctrl+X O` (after auto mode blocks a command, or the sandbox a site): allow the command once, or the site for this session; Claude retries
 
 ## Write the prompt
 
@@ -281,7 +281,7 @@ Rules in `.claude/rules/` and `~/.claude/rules/` load like `CLAUDE.md`; a rule w
 - `/memory`: edit CLAUDE.md / rules files, toggle auto-memory (project-scoped)
 - `/run-skill-generator` ⚡: teach `/run` and `/verify` how to build, launch and drive this project
 - `/claude-approvals [request]` ⚡: edit, explain or tune your Claude Approvals policy file or classifier; the policy sets who must approve each path of a GitHub PR (needs feature-flag fetching)
-- `/design-sync [hint]` ⚡: sync a React design system to Claude Design
+- `/design-sync [hint]` ⚡: publish your repository's React design system to claude.ai as a Design System artifact
 - `/team-onboarding` ⚡: onboarding guide for teammates
 
 ## Inspect & diagnose
@@ -355,9 +355,6 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 - `/remote-env`: default environment for cloud agents
 - `/install-github-app`: Claude GitHub App for a repo
 - `/install-slack-app`: Claude Slack app
-- `/design-login`: authorize design-system access for `/design-sync`
-- `/design consent`: grant Claude access to your Claude Design projects (saved to your account)
-- `/design revoke`: withdraw that access
 - `/setup-bedrock`: Amazon Bedrock auth
 - `/setup-vertex`: Google Cloud auth
 
