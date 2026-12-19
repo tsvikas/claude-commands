@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.346 (2026-12-11) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.347 (2026-12-14) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -25,7 +25,7 @@ Lines describe the latest Opus, Sonnet, Haiku and Fable models through Anthropic
 - [Configure](#configure) — settings, permissions, sandbox, MCP, plugins, skills, look & feel, account, integrations
 - [Updates](#updates) — changelog, restart to apply an update
 - [Learn](#learn) — help, lessons
-- [Extras](#extras) — radio, stickers, passes
+- [Extras](#extras) — radio, virtual pet, stickers, passes
 
 Also in here: [what ultracode actually does](#what-ultracode-does).
 
@@ -56,6 +56,8 @@ Switching model, or first turning on fast mode, also re-reads the whole conversa
 - `/plan <task>` ⚡: enter plan mode and start planning the task immediately
 - `/cd <path>`: move the session to a new working directory; its project config takes effect
 - `/add-dir <path>`: add a directory without moving the session
+- `Ctrl+X Y` (after auto mode blocks a command): always allow it; Claude retries
+- `Ctrl+X O` (after auto mode blocks a command): allow it once; Claude retries
 
 ## Write the prompt
 
@@ -192,7 +194,7 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 - `←` (on an empty prompt): background or detach the session, then open agent view (your background sessions)
 - `/background [prompt]` · `/bg` ⚡: detach this session to run as a background agent, freeing the terminal
 - `/desktop` · `/app`: continue in the desktop app
-- `/remote-control [name]` · `/rc`: expose this local session to claude.ai; it runs here, mirrored both ways
+- `/remote-control [message|off]` · `/rc`: expose this local session to claude.ai; it runs here, mirrored both ways. A message also goes to Claude; `off` turns it off
 
 ### End it
 
@@ -371,6 +373,7 @@ MCP servers can provide skills too, listed in the `/` menu as `server:skill` (be
 ## Extras
 
 - `/radio`: Claude FM lo-fi radio
+- `/buddy`: hatch or pick a virtual pet that sits beside the message box, through January 3 (Pro, Max or Ultra; fullscreen mode)
 - `/stickers`: check Claude Code sticker availability; for now they are all claimed
 - `/passes`: share a free week with friends
 
