@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.347 (2026-12-14) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.348 (2026-12-15) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -116,6 +116,8 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 - `Ctrl+L` · `Cmd+K`: redraw the screen
 - `PgUp`/`PgDn`: scroll the conversation (fullscreen mode)
 - `Ctrl+Home`/`Ctrl+End`: jump to the conversation's start or end (fullscreen mode)
+- `Shift+Left` (on an empty prompt): show a cursor in the conversation: arrows move it, `Shift`+arrows select text, `Ctrl+Shift+C` · `Cmd+C` copy (fullscreen mode)
+- `Ctrl+]` (at that cursor): open the link under it (fullscreen mode)
 - `Ctrl+X Tab`: move focus to the band, then each pane, then the prompt
 - `Ctrl+X Ctrl+A`: collapse or expand the band
 - `Ctrl+X ←` · `Ctrl+X ↑` (in a pane): grow the pane
@@ -128,7 +130,7 @@ Mods draw in a band above the prompt and in panes; a built-in mod draws the diff
 
 A local `/code-review` follows the review-only rules in `REVIEW.md`: the root one as it is on the default branch, and for a committed change, those in the folders above it.
 
-- `/code-review [effort-level] [--fix] [--comment] [--max-findings n|all|default] [pr#|branch|path]` · `/review` · `/ship:review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`
+- `/code-review [effort-level] [--fix] [--comment] [--include-nits] [--include-pre-existing] [--max-findings n|all|default] [pr#|branch|path]` · `/review` · `/ship:review` ⚡: review the branch's changes, or a PR/branch/path, for bugs and CLAUDE.md violations. Runs as a background subagent. `--fix` applies findings, `--comment` posts them on the PR. With no effort level it reuses the last one you typed. `--max-findings` reports more or fewer findings than the usual limit, and is reused until you pass `default`. Below max effort it hides minor findings and bugs that predate the change; `--include-nits` and `--include-pre-existing` show them
 - `/code-review ultra` · `/ultrareview` · `ultrareview` ☁️: deeper review, multi-agent cloud run (usage credits). `--post` preselects posting the findings to a github.com PR
 - `/simplify [target]` ⚡: simplify the code (runs 4 parallel agents: reuse, simplify, efficiency, abstraction level)
 - `/security-review` ⚡: review the local changes for injection / auth / data-exposure risks
@@ -289,6 +291,7 @@ Rules in `.claude/rules/` and `~/.claude/rules/` load like `CLAUDE.md`; a rule w
 - `/doctor` · `/checkup` ⚡: setup checkup that proposes fixes; issues include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
 - `/doctor prompt-audit [path]` ⚡: audit CLAUDE.md files, skills, agents and commands for prompting written for older models
 - `/skill-doctor`: which of your loaded skills go unused and what each costs in context, so you can prune them (needs feature-flag fetching)
+- `/notifications`: list this session's notifications, such as an expiring login or an MCP server that needs sign-in (rolling out)
 - `/debug [description]` ⚡: enable debug logging and troubleshoot
 - `/heapdump`: heap snapshot for memory diagnosis
 - `/feedback [report]` · `/bug` · `/share`: send product feedback about Claude Code
