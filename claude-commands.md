@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.352 (2026-12-17) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.353 (2026-12-18) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -58,6 +58,7 @@ Switching model, or first turning on fast mode, also re-reads the whole conversa
 - `/add-dir <path>`: add a directory without moving the session
 - `Ctrl+X Y` (after auto mode blocks a command, or the sandbox a site): always allow it; Claude retries
 - `Ctrl+X O` (after auto mode blocks a command, or the sandbox a site): allow the command once, or the site for this session; Claude retries
+- `Ctrl+X D` (after auto mode blocks a command, or the sandbox a site): deny it and go on to the next prompt
 
 ## Write the prompt
 
@@ -316,7 +317,7 @@ What you set here is persistent between sessions.
 ### Extensions
 
 Skills and plugins you enable on claude.ai also load in your terminal sessions.
-MCP servers can provide skills too, listed in the `/` menu as `server:skill` (beta).
+MCP servers can provide skills too, listed in the `/` menu as `server:skill`.
 
 - `/plugin [subcommand]`: manage plugins (list, install, enable, disable)
 - `/plugin install <plugin>@<marketplace>`: install a marketplace plugin at user scope, without a confirmation step
