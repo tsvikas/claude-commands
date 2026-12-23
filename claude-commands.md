@@ -1,7 +1,7 @@
 # Claude Code Commands and Shortcuts Cheatsheet
 
 Categorized reference for built-in slash commands and keyboard shortcuts, by task.
-Snapshot as of v2.1.353 (2026-12-18) — canonical list: <https://code.claude.com/docs/en/commands.md>
+Snapshot as of v2.1.354 (2026-12-21) — canonical list: <https://code.claude.com/docs/en/commands.md>
 
 Symbols: ⚡ costs tokens · ☁️ runs in the cloud.
 `<arg>` is required, `[arg]` is optional: without it a command runs with no input or opens a picker, unless its line says otherwise.
@@ -45,6 +45,7 @@ Switching model, or first turning on fast mode, also re-reads the whole conversa
 `/advisor`, `/output-style` and `/effort` keep the prompt cache.
 
 - `/effort [level|auto|status]` · `←`/`→` (in the model picker): set the effort level for the current model: low/medium/high/xhigh/max (max is session-only). `status` prints it. `s` in the picker: this session only
+- `Shift+Up` / `Shift+Down` · `Ctrl+X =` / `Ctrl+X -`: raise or lower the effort level for this session; the `Ctrl+X` keys are for terminals that don't pass on `Shift+Up`, such as Apple Terminal (needs feature-flag fetching)
 - `/effort ultracode [on|off]` · `Tab` (in the `/effort` slider): plan a workflow for every substantive task, at the current effort level (session-only)
 - `/advisor [model|off]`: second model for guidance
 - `/output-style [style]`: switch output style: default, proactive, concise, explanatory, learning; saved for this project, in `.claude/settings.local.json`
@@ -224,6 +225,7 @@ From the shell, `claude attach <id|name>` reattaches to one; `claude --help` als
 - `/goal [condition|clear]` ⚡: keep working until a condition is met. With no argument, shows the current goal
 - `/loop [interval] [prompt]` · `/proactive` ⚡: run a prompt on an interval (or self-paced); with no prompt it runs an autonomous check, or `.claude/loop.md`
 - `/schedule [description]` · `/routines` ⚡ ☁️: cloud scheduled tasks: a cloud agent that starts on a cron schedule or once at a set time
+- `/big-bets [area or idea]` ⚡ ☁️: find the work that could make or save you the most money; a cloud session works for about an hour and publishes the results as an Artifact (rolling out, Max/Ultra/Team/Enterprise)
 
 ### See what is running, and control it
 
@@ -291,7 +293,7 @@ Rules in `.claude/rules/` and `~/.claude/rules/` load like `CLAUDE.md`; a rule w
 - `/usage` · `/cost` · `/stats`: session cost and plan limits; also breakdowns per skill, agent and `/loop`, plus prompt-cache hit ratio. `f` applies the fixes its warnings name
 - `/status`: version, model, account, connectivity; also session kind, GitHub connection for cloud sessions, and setup problems in agent, skill and command files, keybindings and hook matchers
 - `/doctor` · `/checkup` ⚡: setup checkup that proposes fixes; issues include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
-- `/doctor prompt-audit [path]` ⚡: audit CLAUDE.md files, skills, agents and commands for prompting written for older models
+- `/doctor prompt-audit [path]` ⚡: audit your instructions for prompting written for older models; covers CLAUDE.md files, skills, agents, commands and saved memories, and finds writing-style rules that make Claude's writing worse
 - `/skill-doctor`: which of your loaded skills go unused and what each costs in context, so you can prune them (needs feature-flag fetching)
 - `/notifications`: list this session's notifications, such as an expiring login or an MCP server that needs sign-in (rolling out)
 - `/debug [description]` ⚡: enable debug logging and troubleshoot
@@ -423,9 +425,6 @@ Not out yet at 2.1.332 - re-check at each refresh; they go in the sheet when the
 /send-to-project  - send the session to a Claude Project; only the user can run it. In
    the / menu of some accounts, behind the tengu_amber_tributary_dotterel flag, off by
    default; the docs say Projects are not in the terminal CLI
-Shift+Up/Shift+Down, Ctrl+X =/Ctrl+X -  - raise or lower the effort level, up to xhigh
-   (session-only). On for some accounts, behind the tengu_velvety_kay flag, off by
-   default; not in the docs
 
 /artifact-design, /keybindings-help  - bundled skills registered userInvocable:!1
    at 2.1.286: reference for Claude to load, absent from the docs table and from

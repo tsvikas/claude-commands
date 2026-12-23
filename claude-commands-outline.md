@@ -6,7 +6,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 ## [Set how Claude runs](claude-commands.md#set-how-claude-runs)
 
 - **Set at the start:** `/model`, `/fast`, `Alt+T`
-- **Change any time:** `/effort`, `/effort ultracode`, `/advisor`, `/output-style`
+- **Change any time:** `/effort`, `Shift+Up` / `Shift+Down`, `/effort ultracode`, `/advisor`, `/output-style`
 - **What Claude may do, and where:** `Shift+Tab`, `/plan`, `/plan <task>`, `/cd`, `/add-dir`, `Ctrl+X Y`, `Ctrl+X O`, `Ctrl+X D`
 
 ## [Write the prompt](claude-commands.md#write-the-prompt)
@@ -41,7 +41,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 - **Hand a task to a copy of this conversation:** `/subtask`, `/fork`
 - **Run agents in parallel:** `ultracode`, `/batch`, `/deep-research`
-- **Keep Claude working unattended:** `/goal`, `/loop`, `/schedule`
+- **Keep Claude working unattended:** `/goal`, `/loop`, `/schedule`, `/big-bets`
 - **See what is running, and control it:** `/tasks`, `Ctrl+X Ctrl+K`, `/workflows`, `/list-agents`
 
 ## [Artifacts](claude-commands.md#artifacts)
