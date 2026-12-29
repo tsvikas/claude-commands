@@ -291,6 +291,8 @@ Rules in `.claude/rules/` and `~/.claude/rules/` load like `CLAUDE.md`; a rule w
 ## Inspect & diagnose
 
 - `/usage` · `/cost` · `/stats`: session cost and plan limits; also breakdowns per skill, agent and `/loop`, plus prompt-cache hit ratio. `f` applies the fixes its warnings name
+- `/project [id|address|clear] [--save]`: set the claude.ai Project for this session's usage reports; `--save` keeps it for later sessions in the same folder. With no argument, shows the current one (Enterprise, needs feature-flag fetching)
+- `/tags [tag=value ...|clear]`: choose up to five of your admin's tags for this session's usage reports (Enterprise, needs feature-flag fetching)
 - `/status`: version, model, account, connectivity; also session kind, GitHub connection for cloud sessions, and setup problems in agent, skill and command files, keybindings and hook matchers
 - `/doctor` · `/checkup` ⚡: setup checkup that proposes fixes; issues include unused skills/MCP/plugins, redundant `CLAUDE.md` content and slow hooks
 - `/doctor prompt-audit [path]` ⚡: audit your instructions for prompting written for older models; covers CLAUDE.md files, skills, agents, commands and saved memories, and finds writing-style rules that make Claude's writing worse

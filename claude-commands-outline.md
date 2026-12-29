@@ -59,7 +59,7 @@ Generated from it by `tools/outline.py`; edit the sheet, not this file.
 
 ## [Inspect & diagnose](claude-commands.md#inspect--diagnose)
 
-- `/usage`, `/status`, `/doctor`, `/doctor prompt-audit`, `/skill-doctor`, `/notifications`, `/debug`, `/heapdump`, `/feedback`
+- `/usage`, `/project`, `/tags`, `/status`, `/doctor`, `/doctor prompt-audit`, `/skill-doctor`, `/notifications`, `/debug`, `/heapdump`, `/feedback`
 
 ## [Configure](claude-commands.md#configure)
 
